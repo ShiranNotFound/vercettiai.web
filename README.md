@@ -1,0 +1,2 @@
+# vercettiai.web
+Mükemmel AI
